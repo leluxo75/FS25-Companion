@@ -1,13 +1,14 @@
 # FS25 Companion — by leLuxo
 
-![FS25 Companion 1.7](images/1_affiche.png)
+![FS25 Companion 1.8](images/1_affiche.png)
 
-Compagnon de jeu **et** overlay de stream pour **Farming Simulator 25**. Gratuit, en français et en anglais. Pas besoin d'être streamer : le Compagnon marche aussi tout seul, en solo ou en multi.
+Compagnon de jeu **et** overlay de stream pour **Farming Simulator 25**. En français, anglais, allemand et portugais. Pas besoin d'être streamer : le Compagnon marche aussi tout seul, en solo ou en multi.
 
-*Game companion **and** stream overlay for **Farming Simulator 25**. Free, in English and French. [English below](#english).*
+*Game companion **and** stream overlay for **Farming Simulator 25**. In English, French, German and Portuguese. [English below](#english).*
 
 > ⚠️ **Mod non officiel** pour Farming Simulator 25, gratuit, non affilié à GIANTS Software. Farming Simulator est une marque de GIANTS Software. — *Unofficial, free mod for Farming Simulator 25, not affiliated with GIANTS Software.*
 
+- 🚜 **Missions** (nouveau en 1.8) : tes voisins te proposent des travaux avec une prime (écran du tracteur, Ctrl + P), et ton chat Twitch peut t'envoyer des missions avec les points de chaîne (chaînes Affiliées et Partenaires). Suivi dans le jeu, le Compagnon et le stream. Aussi en 1.8 : nos infos dans la mini-carte du jeu et la 🌱 rotation des cultures dans la fiche du champ.
 - 📱 **Compagnon** (2e écran, tablette ou téléphone) : carte comme celle du jeu, fiches des champs avec la ➜ **prochaine étape** et le travail en cours, 🛒 **achat de champs et de bâtiments**, 🏠 bâtiments **regroupés et renommés**, 📦 stocks avec prix et conseil « Vends / Attends / Garde », 📜 contrats, liste « À faire », alertes (dont l'ouvrier arrêté), qui fait quoi, 📍 repères et téléportation, 💬 live et chat Twitch.
 - 🎮 **Dans le jeu** : 🧭 **GPS par les vraies routes** (chevrons ou points dans le bon sens de ta voie), 🗺️ **mini-carte** avec tes ouvriers (zone faite, %), les couleurs des champs, les autres joueurs et le ping, blocs d'infos à placer où tu veux (À faire, Champ actuel, Météo, Alertes, chat Twitch), boussole, touche F9.
 - 🎥 **Stream (OBS)** : ton véhicule, tes outils, le champ, la météo, l'argent, la mini-carte… dans une page à ajouter dans OBS, blocs aimantés à placer à la souris, possible sur un 2e PC de stream.
@@ -15,7 +16,7 @@ Compagnon de jeu **et** overlay de stream pour **Farming Simulator 25**. Gratuit
 
 ## 📋 Toutes les fonctionnalités
 
-![Toutes les fonctionnalités de FS25 Companion 1.7](images/1.7-fr-6-tout.jpg)
+![Toutes les fonctionnalités de FS25 Companion 1.8](images/1.8-fr-6-tout.jpg)
 
 ## ⬇️ Télécharger
 
@@ -25,7 +26,7 @@ La dernière version est dans **[Releases](../../releases/latest)** : téléchar
 - Pas besoin de désinstaller l'ancienne version : tes réglages sont gardés.
 - L'application installe et met à jour le mod toute seule.
 - 💡 Lance FS25 Companion **avant** le jeu : si le jeu est déjà ouvert, Windows bloque le fichier du mod et la mise à jour ne peut pas se faire.
-- **Multijoueur** : le serveur (dédié ou hôte) doit avoir la même version du mod. Prends `FS25_Companion.zip` dans la page de la version (Assets) et mets-le dans le dossier mods du serveur. Depuis la 1.5, **retire l'ancien `FS25_StreamDashboard.zip`** du serveur.
+- **Multijoueur** : le serveur (dédié ou hôte) doit avoir la même version du mod. Prends `FS25_Companion.zip` dans ton dossier mods (`Documents\My Games\FarmingSimulator2025\mods`, l'application le tient à jour) et mets-le dans le dossier mods du serveur. Depuis la 1.5, **retire l'ancien `FS25_StreamDashboard.zip`** du serveur.
 - **Crossplay (PlayStation / Xbox)** : l'application et le mod sont pour PC uniquement. Les joueurs console ne peuvent pas rejoindre un serveur où le mod est installé.
 
 ## 💬 Aide et communauté
@@ -37,8 +38,9 @@ La dernière version est dans **[Releases](../../releases/latest)** : téléchar
 
 ## English
 
-![FS25 Companion 1.7](images/1_poster_en.png)
+![FS25 Companion 1.8](images/1_poster_en.png)
 
+- 🚜 **Missions** (new in 1.8): your neighbors offer you jobs with a bonus (tractor screen, Ctrl + P), and your Twitch chat can send you missions with channel points (Affiliate and Partner channels). Tracked in the game, the Companion and the stream. Also in 1.8: our info in the game's mini-map and 🌱 crop rotation in the field card.
 - 📱 **Companion** (2nd screen, tablet or phone): map like the game's, field cards with the ➜ **next step** and work in progress, 🛒 **buy fields and buildings**, 🏠 **grouped and renamed** buildings, 📦 storage with prices and "Sell / Wait / Keep" advice, 📜 contracts, to-do list, alerts (including stopped workers), who does what, 📍 markers and teleport, 💬 Twitch live and chat.
 - 🎮 **In game**: 🧭 **GPS on the real roads** (chevrons or dots in the right direction of your lane), 🗺️ **mini-map** with your workers (done area, %), field colours, other players and ping, info blocks you place anywhere (to-do, current field, weather, alerts, Twitch chat), compass, F9 key.
 - 🎥 **Stream (OBS)**: your vehicle, implements, field, weather, money, mini-map… in a page you add to OBS, snapping blocks you place with the mouse, works on a 2nd streaming PC too.
@@ -46,11 +48,11 @@ La dernière version est dans **[Releases](../../releases/latest)** : téléchar
 
 ### 📋 All features
 
-![All features of FS25 Companion 1.7](images/1.7-en-6-all-features.jpg)
+![All features of FS25 Companion 1.8](images/1.8-en-6-all-features.jpg)
 
 **Download**: get the installer (.exe) from **[Releases](../../releases/latest)** and run it. If Windows says "Windows protected your PC", click "More info" then "Run anyway". The app installs and updates the mod by itself.
 **💡 Tip**: start FS25 Companion **before** the game: if the game is already open, Windows locks the mod file and the update can't happen.
-**Multiplayer**: the server needs the same mod version: put `FS25_Companion.zip` (from the release Assets) in the server's mods folder, and since 1.5 **remove the old `FS25_StreamDashboard.zip`**. PC only: console players can't join a server that runs the mod.
+**Multiplayer**: the server needs the same mod version: put `FS25_Companion.zip` from your mods folder (`Documents\My Games\FarmingSimulator2025\mods`, kept up to date by the app) in the server's mods folder, and since 1.5 **remove the old `FS25_StreamDashboard.zip`**. PC only: console players can't join a server that runs the mod.
 **Help**: Discord https://discord.gg/xhsWj2e5z3 · Support: https://ko-fi.com/leluxo
 
 ## Licence
